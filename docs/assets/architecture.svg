@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="760" viewBox="0 0 1280 760" role="img" aria-labelledby="title desc">
+<title id="title">FIX Insight implemented architecture</title>
+<desc id="desc">Deterministic parsing and validation, simulated order lifecycle analytics, React UI, and an optional server-side AI boundary.</desc>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0L10 5L0 10" fill="#647B91"/></marker></defs>
+<rect width="1280" height="760" fill="#F7FAFD"/>
+<text x="40" y="48" fill="#183047" font-size="28" font-family="Arial,sans-serif" font-weight="700">FIX Insight | deterministic core, optional AI</text>
+<text x="40" y="78" fill="#50697E" font-size="16" font-family="Arial,sans-serif">Actual application structure. Screenshots use synthetic inputs with FIX_ENABLE_AI=0.</text>
+<rect x="40" y="118" width="340" height="130" rx="12" fill="#E7F0FB" stroke="#B9CBDC"/>
+<text x="58" y="147" fill="#183047" font-size="19" font-family="Arial,sans-serif" font-weight="700">FIX messages / synthetic replay</text>
+<text x="58" y="175" fill="#38536A" font-size="15" font-family="Arial,sans-serif">Delimiter-aware tokenization</text>
+<text x="58" y="199" fill="#38536A" font-size="15" font-family="Arial,sans-serif">Preserve field order and occurrences</text>
+<text x="58" y="223" fill="#38536A" font-size="15" font-family="Arial,sans-serif">No provider required</text>
+<rect x="470" y="118" width="350" height="130" rx="12" fill="#E7F0FB" stroke="#B9CBDC"/>
+<text x="488" y="147" fill="#183047" font-size="19" font-family="Arial,sans-serif" font-weight="700">Python deterministic core</text>
+<text x="488" y="175" fill="#38536A" font-size="15" font-family="Arial,sans-serif">Message and integrity validation</text>
+<text x="488" y="199" fill="#38536A" font-size="15" font-family="Arial,sans-serif">Orchestra subset schema</text>
+<text x="488" y="223" fill="#38536A" font-size="15" font-family="Arial,sans-serif">Known facts + template explanation</text>
+<rect x="910" y="118" width="330" height="130" rx="12" fill="#E7F0FB" stroke="#B9CBDC"/>
+<text x="928" y="147" fill="#183047" font-size="19" font-family="Arial,sans-serif" font-weight="700">FastAPI → React analyzer</text>
+<text x="928" y="175" fill="#38536A" font-size="15" font-family="Arial,sans-serif">Structured API response</text>
+<text x="928" y="199" fill="#38536A" font-size="15" font-family="Arial,sans-serif">Parsed values and protocol evidence</text>
+<text x="928" y="223" fill="#38536A" font-size="15" font-family="Arial,sans-serif">Browser parser fallback is local mode</text>
+<path d="M380 183L470 183" fill="none" stroke="#647B91" stroke-width="2" marker-end="url(#a)"/>
+<path d="M820 183L910 183" fill="none" stroke="#647B91" stroke-width="2" marker-end="url(#a)"/>
+<rect x="40" y="318" width="340" height="130" rx="12" fill="#E7F0FB" stroke="#B9CBDC"/>
+<text x="58" y="347" fill="#183047" font-size="19" font-family="Arial,sans-serif" font-weight="700">Synthetic lifecycle replay</text>
+<text x="58" y="375" fill="#38536A" font-size="15" font-family="Arial,sans-serif">Start / pause / resume / stop</text>
+<text x="58" y="399" fill="#38536A" font-size="15" font-family="Arial,sans-serif">TradingDataService state</text>
+<text x="58" y="423" fill="#38536A" font-size="15" font-family="Arial,sans-serif">Order requests ≠ confirmed fills</text>
+<rect x="470" y="318" width="350" height="130" rx="12" fill="#E7F0FB" stroke="#B9CBDC"/>
+<text x="488" y="347" fill="#183047" font-size="19" font-family="Arial,sans-serif" font-weight="700">AnalyticsBridge → Analytics</text>
+<text x="488" y="375" fill="#38536A" font-size="15" font-family="Arial,sans-serif">Bounded in-memory event history</text>
+<text x="488" y="399" fill="#38536A" font-size="15" font-family="Arial,sans-serif">5-minute event-time snapshots</text>
+<text x="488" y="423" fill="#38536A" font-size="15" font-family="Arial,sans-serif">Separate per-currency totals</text>
+<rect x="910" y="318" width="330" height="130" rx="12" fill="#E7F0FB" stroke="#B9CBDC"/>
+<text x="928" y="347" fill="#183047" font-size="19" font-family="Arial,sans-serif" font-weight="700">React Trading Flow</text>
+<text x="928" y="375" fill="#38536A" font-size="15" font-family="Arial,sans-serif">Poll snapshot and replay status</text>
+<text x="928" y="399" fill="#38536A" font-size="15" font-family="Arial,sans-serif">Instrument rankings + findings</text>
+<text x="928" y="423" fill="#38536A" font-size="15" font-family="Arial,sans-serif">Simulated connected flow only</text>
+<path d="M380 383L470 383" fill="none" stroke="#647B91" stroke-width="2" marker-end="url(#a)"/>
+<path d="M820 383L910 383" fill="none" stroke="#647B91" stroke-width="2" marker-end="url(#a)"/>
+<rect x="40" y="530" width="780" height="130" rx="12" fill="#FFF0D8" stroke="#B9CBDC"/>
+<text x="58" y="559" fill="#183047" font-size="19" font-family="Arial,sans-serif" font-weight="700">Optional server-side summaries / chat</text>
+<text x="58" y="587" fill="#38536A" font-size="15" font-family="Arial,sans-serif">FIX_ENABLE_AI=1 is an explicit opt-in; disabled during the captured demo.</text>
+<text x="58" y="611" fill="#38536A" font-size="15" font-family="Arial,sans-serif">AI paths share a bounded attempt budget and interval. Keys stay server-side.</text>
+<text x="58" y="635" fill="#38536A" font-size="15" font-family="Arial,sans-serif">Deterministic templates and validation do not depend on a provider.</text>
+<path d="M645 448L645 530" fill="none" stroke="#647B91" stroke-width="2" marker-end="url(#a)"/>
+<rect x="910" y="530" width="330" height="130" rx="12" fill="#EEE9FB" stroke="#B9CBDC"/>
+<text x="928" y="559" fill="#183047" font-size="19" font-family="Arial,sans-serif" font-weight="700">Evidence boundary</text>
+<text x="928" y="587" fill="#38536A" font-size="15" font-family="Arial,sans-serif">No whole-market inference</text>
+<text x="928" y="611" fill="#38536A" font-size="15" font-family="Arial,sans-serif">No FX conversion or order routing</text>
+<text x="928" y="635" fill="#38536A" font-size="15" font-family="Arial,sans-serif">No production FIX certification</text>
+</svg>

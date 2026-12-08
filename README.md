@@ -1,8 +1,34 @@
 # FIX Insight
 
 A deterministic FIX decoder and simulated trading-flow dashboard with optional,
-bounded Gemini summaries. Order requests and confirmed fills are counted separately.
+bounded AI summaries. Order requests and confirmed fills are counted separately.
 Statistics describe the connected FIX flow, not the whole market.
+
+## At a glance
+
+- **Deterministic core:** delimiter-aware parsing, ordered field evidence,
+  integrity/schema findings, and template explanations.
+- **Interactive demo:** message analysis, order building, and a synthetic
+  order-lifecycle replay with separate request and confirmed-fill statistics.
+- **Explicit AI boundary:** server-side opt-in, bounded attempts, and deterministic
+  fallback; the screenshots below use `FIX_ENABLE_AI=0` and require no provider.
+
+![Implemented FIX Insight architecture](docs/assets/architecture.svg)
+
+### Actual local demo
+
+![Synthetic FIX message analyzed by the running local application](docs/assets/message-analyzer.png)
+
+A built-in synthetic AAPL limit order, analyzed by the Python backend with the
+**Template** provider. The ticker-style background is decorative simulated data;
+it is not a market feed. The screenshot contains no real order or account data.
+
+![Completed synthetic trading replay in the running local dashboard](docs/assets/trading-flow.png)
+
+The existing **Trading Flow** UI after a 1,500-message synthetic replay at
+100 messages/second. Order requests, confirmed fills, and monetary rankings are
+displayed separately; the capture does not show production trading or live AI.
+See [the capture and verification record](docs/portfolio-verification.md).
 
 ## Run locally
 
